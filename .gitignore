@@ -1,3 +1,18 @@
+# Local files
+*/state
+.env
+.env.local
+.env.dev
+.env.prod   
+
+# first task - leave ONLY files related to task 1 : Service Discovery
+bicep/*
+bicep
+terraform/*
+terraform
+CLAUDE.md
+
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
